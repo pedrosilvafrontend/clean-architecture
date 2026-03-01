@@ -3,7 +3,7 @@ package database
 import (
 	"database/sql"
 
-	"github.com/seuuser/clean-architecture-orders/internal/entity"
+	"github.com/pedrosilvafrontend/clean-architecture/internal/entity"
 )
 
 type OrderRepository struct {

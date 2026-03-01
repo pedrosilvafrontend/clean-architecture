@@ -5,8 +5,8 @@ import (
 	"net/http"
 
 	"github.com/go-chi/chi/v5"
-	"github.com/seuuser/clean-architecture-orders/internal/entity"
-	"github.com/seuuser/clean-architecture-orders/internal/usecase"
+	"github.com/pedrosilvafrontend/clean-architecture/internal/entity"
+	"github.com/pedrosilvafrontend/clean-architecture/internal/usecase"
 )
 
 type OrderHandler struct {

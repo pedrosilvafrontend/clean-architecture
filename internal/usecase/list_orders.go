@@ -1,8 +1,8 @@
 package usecase
 
 import (
-	"github.com/seuuser/clean-architecture-orders/internal/entity"
-	"github.com/seuuser/clean-architecture-orders/internal/repository"
+	"github.com/pedrosilvafrontend/clean-architecture/internal/entity"
+	"github.com/pedrosilvafrontend/clean-architecture/internal/repository"
 )
 
 type ListOrdersUseCase struct {

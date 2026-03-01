@@ -10,12 +10,12 @@ import (
 	_ "github.com/lib/pq"
 	"google.golang.org/grpc"
 
-	"github.com/seuuser/clean-architecture-orders/internal/infra/database"
-	graphqlInfra "github.com/seuuser/clean-architecture-orders/internal/infra/graphql"
-	grpcInfra "github.com/seuuser/clean-architecture-orders/internal/infra/grpc"
-	"github.com/seuuser/clean-architecture-orders/internal/infra/grpc/pb"
-	"github.com/seuuser/clean-architecture-orders/internal/infra/web"
-	"github.com/seuuser/clean-architecture-orders/internal/usecase"
+	"github.com/pedrosilvafrontend/clean-architecture/internal/infra/database"
+	graphqlInfra "github.com/pedrosilvafrontend/clean-architecture/internal/infra/graphql"
+	grpcInfra "github.com/pedrosilvafrontend/clean-architecture/internal/infra/grpc"
+	"github.com/pedrosilvafrontend/clean-architecture/internal/infra/grpc/pb"
+	"github.com/pedrosilvafrontend/clean-architecture/internal/infra/web"
+	"github.com/pedrosilvafrontend/clean-architecture/internal/usecase"
 )
 
 func main() {

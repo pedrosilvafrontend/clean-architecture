@@ -2,8 +2,8 @@ package grpc
 
 import (
 	"context"
-	"github.com/seuuser/clean-architecture-orders/internal/infra/grpc/pb"
-	"github.com/seuuser/clean-architecture-orders/internal/usecase"
+	"github.com/pedrosilvafrontend/clean-architecture/internal/infra/grpc/pb"
+	"github.com/pedrosilvafrontend/clean-architecture/internal/usecase"
 )
 
 type OrderService struct {

@@ -2,7 +2,7 @@ package graphql
 
 import (
 	"github.com/graphql-go/graphql"
-	"github.com/seuuser/clean-architecture-orders/internal/usecase"
+	"github.com/pedrosilvafrontend/clean-architecture/internal/usecase"
 )
 
 func NewSchema(listUC *usecase.ListOrdersUseCase) (graphql.Schema, error) {

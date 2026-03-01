@@ -1,6 +1,6 @@
 package repository
 
-import "github.com/seuuser/clean-architecture-orders/internal/entity"
+import "github.com/pedrosilvafrontend/clean-architecture/internal/entity"
 
 type OrderRepository interface {
 	FindAll() ([]entity.Order, error)
