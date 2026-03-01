@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS orders (
+    id VARCHAR(36) PRIMARY KEY,
+    price NUMERIC(10,2),
+    tax NUMERIC(10,2)
+);

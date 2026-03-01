@@ -1,0 +1,19 @@
+POST http://localhost:8000/order
+Content-Type: application/json
+
+{
+  "id": "1",
+  "price": 100,
+  "tax": 10
+}
+
+### REST
+GET http://localhost:8000/order
+
+### GraphQL
+POST http://localhost:8080/graphql
+Content-Type: application/json
+
+{
+  "query": "{ ListOrders { id price tax } }"
+}

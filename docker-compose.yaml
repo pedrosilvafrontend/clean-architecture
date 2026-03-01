@@ -1,0 +1,38 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgres:15
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: orders
+    ports:
+      - "5432:5432"
+
+  migrate:
+    image: migrate/migrate
+    depends_on:
+      - db
+    volumes:
+      - ./internal/infra/database/migrations:/migrations
+    command:
+      [
+        "-path",
+        "/migrations",
+        "-database",
+        "postgres://postgres:postgres@db:5432/orders?sslmode=disable",
+        "up",
+      ]
+
+  app:
+    build: .
+    depends_on:
+      - migrate
+    environment:
+      DB_HOST: db
+    ports:
+      - "8000:8000"
+      - "50051:50051"
+      - "8080:8080"
