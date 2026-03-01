@@ -44,7 +44,7 @@ func main() {
 	go func() {
 		handler := &web.OrderHandler{
 			ListOrdersUseCase: listUC,
-			Repository:        repo,
+			OrderRepo:         repo,
 		}
 		http.ListenAndServe(":8000", handler.Routes())
 	}()
