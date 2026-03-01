@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package pb;
 
-option go_package = "internal/infra/grpc/pb";
+option go_package = "github.com/pedrosilvafrontend/clean-architecture/internal/infra/grpc/pb;pb";
 
 service OrderService {
   rpc ListOrders (Empty) returns (OrderList);
